@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "How to onboard new users",
+    "category": "Guides",
+    "updatedAt": "Updated 2 hours ago",
+    "description": "Step-by-step checklist and templates for onboarding users across teams."
+  },
+  {
+    "id": 2,
+    "title": "Design system usage",
+    "category": "Documentation",
+    "updatedAt": "Updated yesterday",
+    "description": "Rules for typography, spacing, and component usage across products."
+  },
+  {
+    "id": 3,
+    "title": "API integration process",
+    "category": "Engineering",
+    "updatedAt": "Updated 3 days ago",
+    "description": "Standard integration flow, code examples, and release requirements."
+  }
+]
